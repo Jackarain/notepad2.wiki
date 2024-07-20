@@ -1,6 +1,3 @@
-Welcome to the notepad2 wiki!
-
-
 编译 notepad4 步骤：
 
 1. 将 git 版本更新到 versionRev.h 文件中
