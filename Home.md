@@ -10,7 +10,7 @@
 
 `python Locale.py back zh-Hans`
 
-3. 编辑 src/config.h 文件以启用资源内置，修改
+3. 编辑 src/config.h 以及 matepath/src/config.h 文件以启用资源内置，修改
 
 `#define NP2_ENABLE_APP_LOCALIZATION_DLL			1`
 
