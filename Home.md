@@ -2,7 +2,9 @@
 
 1. 将 git 版本更新到 versionRev.h 文件中
 
-`"c:/Program Files/Git/usr/bin/sed" -i "s/^\(.\+\)[0-9a-f]\{8\}\(.\+\)$/\1%GITHUB_SHA:~0,8%\2/gm" ./src/VersionRev.h ./matepath/src/VersionRev.h`
+~~`"c:/Program Files/Git/usr/bin/sed" -i "s/^\(.\+\)[0-9a-f]\{8\}\(.\+\)$/\1%GITHUB_SHA:~0,8%\2/gm" ./src/VersionRev.h ./matepath/src/VersionRev.h`~~
+
+`"c:/Program Files/Git/usr/bin/sed" -i "s/^\(.\+\)[0-9a-f]\{8\}\(.\+\)$/\146bc9f43\2/gm" ./src/VersionRev.h ./matepath/src/VersionRev.h`
 
 2. 更新语言为 zh-Hans
 
