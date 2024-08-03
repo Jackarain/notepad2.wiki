@@ -4,9 +4,13 @@
 
 ~~`"c:/Program Files/Git/usr/bin/sed" -i "s/^\(.\+\)[0-9a-f]\{8\}\(.\+\)$/\1%GITHUB_SHA:~0,8%\2/gm" ./src/VersionRev.h ./matepath/src/VersionRev.h`~~
 
+下面的 `46bc9f43` 即是 GIT COMMIT 哈希前8位
+
 `"c:/Program Files/Git/usr/bin/sed" -i "s/^\(.\+\)[0-9a-f]\{8\}\(.\+\)$/\146bc9f43\2/gm" ./src/VersionRev.h ./matepath/src/VersionRev.h`
 
 2. 更新语言为 `zh-Hans`
+
+进入 locale 目录，执行下面命令：
 
 `python Locale.py back zh-Hans`
 
