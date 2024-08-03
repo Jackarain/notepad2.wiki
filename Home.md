@@ -4,7 +4,7 @@
 
 ~~`"c:/Program Files/Git/usr/bin/sed" -i "s/^\(.\+\)[0-9a-f]\{8\}\(.\+\)$/\1%GITHUB_SHA:~0,8%\2/gm" ./src/VersionRev.h ./matepath/src/VersionRev.h`~~
 
-下面的 `46bc9f43` 即是 GIT COMMIT 哈希前8位
+下面的 `46bc9f43` 即是 GIT COMMIT 哈希前8位，手工执行命令时先复制当前 GIT COMMIT 前8位替换 `46bc9f43`
 
 `"c:/Program Files/Git/usr/bin/sed" -i "s/^\(.\+\)[0-9a-f]\{8\}\(.\+\)$/\146bc9f43\2/gm" ./src/VersionRev.h ./matepath/src/VersionRev.h`
 
